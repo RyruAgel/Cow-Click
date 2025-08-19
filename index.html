@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cow Clicker</title>
+</head>
+<body>
+    <style>
+        body{
+            background-color: aquamarine;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        h2{
+            text-align: center;
+            color: white;
+        }
+        header{
+            background-color:cornflowerblue
+        }
+        *{
+        padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+        }
+        
+        #Lavaca{
+            margin-bottom: 150px;
+            margin-left: 530px;
+            
+        }
+        #Leite{
+            margin-bottom: 530px;
+            margin-top: -150px;
+            margin-left: -1280px;
+        }
+        #Pontos{
+            margin-left:40px;
+           margin-top: 40px;
+        }
+       button{
+        margin-left: 510px;
+       }
+    </style>
+    <script>
+        
+
+
+        let xp = 1//Meu jeito
+
+const Upando = () =>{
+    xp+=1
+    texto.innerText = xp
+}
+
+        let texto = document.createElement("h1")
+
+        texto.innerText = xp
+
+
+        document.body.appendChild(texto)
+        
+
+        texto.style.position = "absolute";
+texto.style.left = "50px";
+texto.style.top = "95px";
+texto.style.color = "black"
+
+
+
+    </script>
+    <header>
+        <h1>Clique na vaca para ganhar leite</h1>
+        <h2>Dev: Sinme</h2>
+    </header>
+    <main><section>
+        <h3 id="Pontos">:</h3>
+        <button onclick="  TextEvent = Upando()"  style="background: url(La\ vaca-Photoroom.png); padding: 0; width: 300px; height: 300px; border: none; margin-bottom: -150px; margin-top: 100px;">
+        <img id = "Leite" width="80px" height="80px" src="pngtree-milk-bottle-with-cow-illustration-clipart-for-projects-png-image_13773093-Photoroom.png" alt="">
+        </button>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
